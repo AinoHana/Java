@@ -1,4 +1,4 @@
-package Paradigmas.Imperativa;
+package paradigmas.imperativa;
 
 public class TipoDeDatos {
     public static void main(String[] args) {

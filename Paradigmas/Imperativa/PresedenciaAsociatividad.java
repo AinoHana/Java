@@ -1,4 +1,4 @@
-package Paradigmas.Imperativa;
+package paradigmas.imperativa;
 
 public class PresedenciaAsociatividad {
     public static void main(String[] args) {

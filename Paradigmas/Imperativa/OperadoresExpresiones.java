@@ -1,4 +1,4 @@
-package Paradigmas.Imperativa;
+package paradigmas.imperativa;
 
 public class OperadoresExpresiones {
     public static void main(String[] args) {
